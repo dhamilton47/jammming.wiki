@@ -1,7 +1,10 @@
-# Jammming
-Build Front-End Web Applications from Scratch - A Codecademy Intensive Course
+## Build Front-End Web Applications from Scratch
+##### <em>A Codecademy Intensive Course</em>
 
-## Unit 3 Project
+***
+
+
+## Unit 3 Project - Jammming
 
 ##### Required Features
 
