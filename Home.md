@@ -3,10 +3,9 @@ Welcome to the jammming wiki!
 # Jammming
 Build Front-End Web Applications from Scratch - A Codecademy Intensive Course
 
-## Jammming Project
+## Unit 3 Project
 
-##### Features
-Below is a list of the website's required features:
+##### Required Features
 
 - Spotify Login — the first time a user searches for a song, album, or artist, Spotify will ask them to log in or set up a new account. You will need to follow the steps in the Spotify Developer Guide to register your application.
 - Search by Song, Album, or Artist - a user can type the name of a song, artist, or album into the search bar and click the SEARCH button. The app will request song data about the user's input from the Spotify library (find Spotify endpoints here).
@@ -25,11 +24,17 @@ Supplied assets. Notice, to complete the project, the HTML/CSS will need to be s
 - image assets — all of the image assets used in the website.
 
 #### A final note
-Whether you're up for the challenge or not, we recommend you consider the following questions before you start coding.
+
+Consider the following questions before you start coding:
 - What components does the application need?
 - How will the application handle state?
 - What methods does the application need?
 - How does the application hook up to the Spotify API?
-- How does the application save a playlist to a user's profile? As you complete the steps, you can compare the structure you devised to the one we use recommend in the project steps.
+- How does the application save a playlist to a user's profile? 
 
-This is a large project. Take your time and review the earlier lessons if you run into problems. Good luck!
+#### Challenge
+
+Complete the assignment without using the step-by-step instructions.
+
+<p style: text-color:  blue;>
+Challenge accepted!!</p>
