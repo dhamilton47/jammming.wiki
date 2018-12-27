@@ -17,10 +17,10 @@
     * SearchBar
         * search
     * SearchResults
-        * AddTrackToPlaylist
-    * Playlist:
+        * addTrackToPlaylist
+    * Playlist (state):
         * changeTitle
-        * deleteTrack
+        * deleteTrackFromPlaylist
         * savePlaylist
-    * TrackList
-    * Track
+    * TrackList (props)
+    * Track (props)
