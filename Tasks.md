@@ -1,3 +1,8 @@
+## Build Front-End Web Applications from Scratch
+##### <em>A Codecademy Intensive Course</em>
+
+***
+
 ### TODO:
 - Spotify
     * Obtain an account
