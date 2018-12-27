@@ -1,0 +1,1 @@
+Spotify Search endpoint returns 4 possible object types, based on the object types allowed in the query.  In our case, case we will be allowing album, artist and track object types.  Since we ultimately need tracks, we need to find a way to convert artist and album into tracks.
