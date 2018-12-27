@@ -1,7 +1,9 @@
 Welcome to the jammming wiki!
 
 # Jammming
-Build Front-End Web Applications from Scratch - A Codecademy Intensive Course Project
+Build Front-End Web Applications from Scratch - A Codecademy Intensive Course
+
+## Jammming Project
 
 ##### Features
 Below is a list of the website's required features:
