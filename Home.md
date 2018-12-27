@@ -1,5 +1,3 @@
-Welcome to the jammming wiki!
-
 # Jammming
 Build Front-End Web Applications from Scratch - A Codecademy Intensive Course
 
