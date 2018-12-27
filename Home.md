@@ -36,5 +36,5 @@ Consider the following questions before you start coding:
 
 Complete the assignment without using the step-by-step instructions.
 
-<p style: text-color:  blue;>
+<p style: "text-color:  blue;">
 Challenge accepted!!</p>
