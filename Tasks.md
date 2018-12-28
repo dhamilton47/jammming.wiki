@@ -12,13 +12,13 @@
 - Incorporate given HTML, CSS amd images.
 - Determine components/methods needed:
     * Spotify account creation/login
-    * App
+    * App {state for SearchBar}
     * AppPlaylist
     * SearchBar
         * search
     * SearchResults
         * addTrackToPlaylist
-    * Playlist (state):
+    * Playlist (state for Playlist):
         * changeTitle
         * deleteTrackFromPlaylist
         * savePlaylist
