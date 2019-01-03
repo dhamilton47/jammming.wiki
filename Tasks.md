@@ -5,22 +5,42 @@
 
 ### TODO:
 - Spotify
-    * Obtain an account
-    * Access developer dashboard.
-    * Follow Developer Guide to register the application.
-- Clean up starting files.
-- Incorporate given HTML, CSS amd images.
+    * Get User authorization
+    * Get Access token
+    * Get Search request
+    * Get Playlist create
+    * Post Playlist add
+- Add/delete songs to Playlist.
+- Change Playlist name.
 - Determine components/methods needed:
-    * Spotify account creation/login
-    * App {state for SearchBar}
-    * AppPlaylist
+    * Spotify methods.
     * SearchBar
         * search
     * SearchResults
-        * addTrackToPlaylist
-    * Playlist (state for Playlist):
+    * Playlist:
         * changeTitle
+        * addTrackToPlaylist
         * deleteTrackFromPlaylist
         * savePlaylist
-    * TrackList (props)
-    * Track (props)
+    * Track - onClick handler for adding/deleting songs to/from playlist
+- Determine how the components communicate with each other:
+    * which need state properties
+    * which utilize props
+
+### COMPLETED:
+- Spotify
+    * Obtain an account
+    * Register the application.
+- Clean up starting files.
+- Incorporate given HTML, CSS amd images.
+- Determine components needed:
+    * Spotify
+    * App including a \<div\> for AppPlaylist
+    * SearchBar
+    * SearchResults
+    * Playlist
+    * TrackList
+    * Track
+- Determine how the components communicate with each other:
+    * which need state properties
+    * which utilize props
