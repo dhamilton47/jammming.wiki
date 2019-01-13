@@ -33,9 +33,4 @@ Consider the following questions before you start coding:
 - How does the application hook up to the Spotify API?
 - How does the application save a playlist to a user's profile? 
 
-#### Challenge
-
-Complete the assignment without using the step-by-step instructions.
-
-### Challenge accepted!!
 
