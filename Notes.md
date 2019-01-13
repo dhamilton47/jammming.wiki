@@ -1,8 +1,8 @@
 ### Spotify
 
-Spotify's API Search endpoint returns 4 possible object types: album, artist, track and playlist.  The type keyword in the query determines which of the four types will be returned.  In our case, case we will be allowing album, artist and track object types.
+Spotify's API Search endpoint returns 4 possible object types: album, artist, track and playlist.  The type keyword in the query determines which of the four types will be returned.  In our case, we will be usingthe track object type.
 
-* How does Spotify work when creating a playlist?
+* How does Spotify work when creating a playlist?  These would be relevant if allowing other object types.
   * Can you add an album to a playlist?  If you can, does this mean Spotify adds all of the songs on that album behind the scenes to the playlist?  Or do we need to then search for all of the tracks on the album ourselves and then add them to the playlist.
   * Can you add an artist to a playlist?  If you can, does this mean Spotify adds all of the songs in songs that artist's library behind the scenes to the playlist?  Or do we need to then search for all of the tracks by that artist ourselves and then add them to the playlist.
   * Regarding the object order:  track is a member of album, album is a member of artist.  If I add a track to a playlist and later add the album that track is from to the playlist, is that track now in my playlist twice, or does Spotify know to remove duplicates.  Same question for either track or album when an artist is added to a playlist.
